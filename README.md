@@ -4,12 +4,6 @@
 
 Building backend systems, automation platforms and API integrations with a focus on clean architecture, reliability and maintainability.
 
-## Projects
-
-- **SNP Orion** — Python backend for publication workflows and VK API integration.
-- **SamoGo** — VK community automation platform in development. [Public showcase](https://github.com/DiAnnaDark/SamoGo_Public).
-- **Orion Monitor** — application logging and service monitoring tool. [Repository](https://github.com/DiAnnaDark/Orion_Monitor_Public).
-
 ## Tech Stack
 
 **Languages:** Java 17/21, Python 3.12, Kotlin, SQL
@@ -35,27 +29,3 @@ Designing reliable backend systems with clear domain boundaries, predictable sta
 Working across Java and Python ecosystems — from Spring-based services to asynchronous automation and integration-heavy backend applications.
 
 Writing systems by day — poetry by night.
-
-<h2>Certifications</h2>
-
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/user-attachments/assets/bd1145df-ab54-4380-847f-f17e0c83795e"><img width="220" src="https://github.com/user-attachments/assets/bd1145df-ab54-4380-847f-f17e0c83795e"></a><br>
-<b>Java Web Development</b><br>
-Skillbox
-</td>
-
-<td align="center">
-<a href="https://github.com/user-attachments/assets/de9ee189-15f2-4a27-ac97-9e10cdebfbef"><img width="220" src="https://github.com/user-attachments/assets/de9ee189-15f2-4a27-ac97-9e10cdebfbef"></a><br>
-<b>Java Practice</b><br>
-Skillbox
-</td>
-
-<td align="center">
-<a href="https://github.com/user-attachments/assets/15b2c7a5-20f0-4f38-a780-fc63ee171f18"><img width="220" src="https://github.com/user-attachments/assets/15b2c7a5-20f0-4f38-a780-fc63ee171f18"></a><br>
-<b>Team Project</b><br>
-Skillbox
-</td>
-</tr>
-</table>
