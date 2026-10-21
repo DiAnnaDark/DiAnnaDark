@@ -4,32 +4,11 @@
 
 Building backend systems, automation platforms and API integrations with a focus on clean architecture, reliability and maintainability.
 
-My current work includes designing and developing a modular publication automation platform with complex domain workflows, moderation, scheduling, background processing, external API integrations and media processing.
+## Projects
 
-## Featured Project — Orion
-
-**Production backend platform · Architecture case study available publicly**
-
-Orion is my flagship backend project: a modular automation platform built around explicit domain boundaries, complex lifecycle workflows, scheduling, background workers, external-system reconciliation, media processing and failure-aware integrations.
-
-**Stack:** Python 3.12 · FastAPI · Uvicorn · SQLite · Docker · VK API · pytest · httpx · ffmpeg
-
-The production repository remains private because it contains customer-specific integrations, operational details and production environment information. Instead, I maintain a public architecture case study describing the engineering decisions, system design and reliability approaches without exposing source code, credentials, production data or proprietary business rules.
-
-- [Read the Orion Architecture Case Study →](./ORION_CASE_STUDY.md)
-- [Orion Monitor — public read-only production monitoring tool →](https://github.com/DiAnnaDark/Orion_Monitor_Public)
-
-## Product in Development — SamoGo
-
-**Independent commercial product · Public showcase available**
-
-SamoGo is a VK community automation platform currently in development. Its product goal is to make user-generated content management, publishing, scheduling and conversational automation approachable for non-technical users by keeping technical complexity inside the platform.
-
-The complete product and unreleased workflows remain private. A small public showcase contains a real backend authentication subsystem and tests so the implementation style can be reviewed without exposing product-defining commercial logic.
-
-**Public sample:** Python 3.12 · SQLite · authentication lifecycle · automated tests
-
-- [SamoGo — public development showcase →](https://github.com/DiAnnaDark/SamoGo_Public)
+- **SNP Orion** — Python backend for publication workflows and VK API integration.
+- **SamoGo** — VK community automation platform in development. [Public showcase](https://github.com/DiAnnaDark/SamoGo_Public).
+- **Orion Monitor** — application logging and service monitoring tool. [Repository](https://github.com/DiAnnaDark/Orion_Monitor_Public).
 
 ## Tech Stack
 
