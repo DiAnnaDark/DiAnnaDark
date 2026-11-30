@@ -12,8 +12,6 @@
 
 ## About Me
 
-I build backend services, automation platforms and API integrations with an emphasis on reliability, data consistency and maintainable architecture. My experience spans Python and Java, from production automation to transactional APIs and team-based microservices.
-
 ```python
 class Developer:
     name = "Dianna Sotnikova"
@@ -25,8 +23,6 @@ class Developer:
     def philosophy(self) -> str:
         return "Code with logic. Create with soul."
 ```
-
-Open to backend development opportunities.
 
 ## Tech Stack
 
