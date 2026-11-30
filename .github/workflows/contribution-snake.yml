@@ -1,0 +1,66 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - feature/profile-redesign
+    paths:
+      - '.github/workflows/contribution-snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Generate light and dark animations
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: DiAnnaDark
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#7c3aed&color_dots=#ebedf0,#e9d5ff,#c4b5fd,#a78bfa,#7c3aed
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e9d5ff&color_dots=#161b22,#39245b,#6841a5,#9965db,#c4b5fd
+
+      - name: Publish SVGs to dedicated branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/github-snake.svg
+          test -s dist/github-snake-dark.svg
+          assets="$(mktemp -d)"
+          cp dist/github-snake*.svg "$assets/"
+          rm -rf dist
+
+          if git ls-remote --exit-code --heads origin refs/heads/snake-output; then
+            git fetch --no-tags origin refs/heads/snake-output
+            git switch -C snake-output FETCH_HEAD
+          else
+            status=$?
+            if [ "$status" -ne 2 ]; then
+              exit "$status"
+            fi
+            git switch --orphan snake-output
+          fi
+
+          cp "$assets/"*.svg .
+          git add -- github-snake.svg github-snake-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update contribution snake"
+          git push origin HEAD:refs/heads/snake-output
