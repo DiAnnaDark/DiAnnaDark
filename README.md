@@ -107,7 +107,17 @@ Exploring real-time voice applications and their architecture: React, TypeScript
 
 Additional mobile development practice: [AndroidCoursesApp](https://github.com/DiAnnaDark/AndroidCoursesApp) — Kotlin, Android SDK, Room, Retrofit and Coroutines.
 
-<!-- Contribution snake: enable this section after generating and verifying the SVGs. -->
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiAnnaDark/DiAnnaDark/snake-output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiAnnaDark/DiAnnaDark/snake-output/github-snake.svg" />
+    <img alt="Animated snake exploring my GitHub contribution graph" src="https://raw.githubusercontent.com/DiAnnaDark/DiAnnaDark/snake-output/github-snake.svg" />
+  </picture>
+</p>
+
+<!-- Contribution animation: Platane/snk. -->
 
 ---
 
